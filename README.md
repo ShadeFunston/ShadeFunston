@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on <br>       - Developing a rock climbing social media app<br>       - Developing my own Godot games<br>    -Creating smaller games in Lua using Pico8<br>    🌱 I’m currently learning <br>       - C# and its different frameworks<br>       - The low-level fundamentals behind graphics programming
+🔭 I’m currently working on <br>       - Developing a rock climbing social media app<br>       - Programming my own Godot games<br>    - Creating smaller games in Lua using Pico8<br>    🌱 I’m currently learning <br>       - C# and its different frameworks<br>       - The low-level fundamentals behind graphics programming
 
 
 ## 🌐 Socials:
