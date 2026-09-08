@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on <br>       - Building a SQLite-like database in C<br>       - Building my own custom math library in C for graphics programming<br><br>🌱 I’m currently learning <br>       - C# and its different frameworks<br>       - The low-level fundamentals behind graphics programming
+🔭 I’m currently working on <br>       - Developing a rock climbing social media app<br>       - Developing my own Godot games<br>    -Creating smaller games in Lua using Pico8<br>    🌱 I’m currently learning <br>       - C# and its different frameworks<br>       - The low-level fundamentals behind graphics programming
 
 
 ## 🌐 Socials:
